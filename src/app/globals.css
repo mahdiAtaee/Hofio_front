@@ -1,0 +1,13 @@
+/* @import "tailwindcss"; */
+@import "tw-animate-css";
+
+@layer theme, base, components, utilities;
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+@import 'tailwindcss';
+
+ol,
+ul,
+menu {
+    list-style: none;
+}
