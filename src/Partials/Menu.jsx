@@ -7,7 +7,8 @@ import ListSubheader from '@mui/material/ListSubheader';
 import FormControl from '@mui/material/FormControl';
 import Select from '@mui/material/Select';
 import { Button, InputAdornment, TextField } from '@mui/material';
-
+import Image from 'next/image';
+import LOGO from '@/assets/img/Logo.png'
 
 const Menu = () => {
     const [value, setValue] = React.useState("")
@@ -19,7 +20,7 @@ const Menu = () => {
             <nav>
                 <ul className='w-full flex items-center justify-between px-4'>
                     <li className='flex-grow'>
-                        DIVAR
+                        <Image src={LOGO} width={100} height={60} alt='logo'/>
                     </li>
                     <div className='flex items-center flex-1/2 gap-4'>
                         <li className='flex items-center flex-grow'>

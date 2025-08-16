@@ -1,19 +1,23 @@
-'use client'
-import './globals.css';
 import Providers from "./Providers";
-import { StyledEngineProvider } from '@mui/material';
+
+export const metadata = {
+  title: "Hofio",
+  icons: {
+    icon: "/icon.png",        // یا /icon.png
+    shortcut: "/icon.png",
+    apple: "/icon.png", // برای iOS
+  },
+};
 
 export default function RootLayout({ children }) {
 
   return (
-    <StyledEngineProvider injectFirst>
-      <html lang="en" dir="ltr">
-        <body>
+    <html lang="en" dir="ltr">
+      <body>
           <Providers>
             {children}
           </Providers>
-        </body>
-      </html>
-    </StyledEngineProvider>
+      </body>
+    </html>
   );
 }
